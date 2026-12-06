@@ -1,0 +1,48 @@
+﻿\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1.6cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{tcolorbox}
+\pagestyle{fancy}\fancyhf{}\lhead{Year 7 Assessment 1}\rhead{Section A: Worked Solutions}\cfoot{\thepage}
+\definecolor{solblue}{RGB}{0,55,150}
+\newcommand{\solution}[1]{\begin{tcolorbox}[colback=blue!3,colframe=solblue,title=Solution,boxrule=.5pt]#1\end{tcolorbox}}
+\begin{document}
+\begin{center}{\Large\bfseries Year 7 Assessment 1 --- Section A}\par\medskip{\large Questions with worked solutions}\end{center}
+\textit{The original questions are reproduced first; each solution is placed in a separate box below it so that no text overlaps.}
+\section*{Question 1 \hfill [8]}
+Calculate the following.
+\begin{enumerate}[label=(\alph*)]
+\item $(-3)+8$
+\item $(5-8)\times(-2-3)$
+\item $(-5+3)^2-27$
+\item $\dfrac{9\times(4^2\div2)}{(-6)-(-4)}$
+\item $8\times\left(\sqrt{81}+\dfrac{(-10)\times3+3}{3^3}\right)$
+\item $1.89\div0.07$
+\end{enumerate}
+\solution{\begin{align*}(a)&=-3+8=\boxed{5}\\(b)&=(-3)(-5)=\boxed{15}\\(c)&=(-2)^2-27=4-27=\boxed{-23}\\(d)&=\frac{9(16/2)}{-2}=\frac{72}{-2}=\boxed{-36}\\(e)&=8\left(9+\frac{-30+3}{27}\right)=8(8)=\boxed{64}\\(f)&=\frac{189}{7}=\boxed{27}\end{align*}}
+\section*{Question 2 \hfill [3]}
+Place the answers from Question 1 into the categories: square, cube, triangular, prime, irrational, negative.
+\solution{Square: $64$.\quad Cube: $27,64$.\quad Triangular: $15$.\\ Prime: $5$.\quad Irrational: none.\quad Negative: $-23,-36$.}
+\section*{Question 3 \hfill [7]}
+\begin{enumerate}[label=(\alph*)]
+\item Find the prime decompositions of $84$ and $630$.
+\item Find the HCF of $84$ and $630$.
+\item Find the LCM of $84$ and $630$.
+\end{enumerate}
+\solution{$84=2^2\times3\times7$, $630=2\times3^2\times5\times7$.\\ HCF $=2\times3\times7=\boxed{42}$.\\ LCM $=2^2\times3^2\times5\times7=\boxed{1260}$.}
+\newpage
+\section*{Question 4 \hfill [8]}
+\begin{enumerate}[label=(\alph*)]
+\item Round $26.07289$ to (i) 3 decimal places; (ii) 3 significant figures.
+\item (i) Calculate $0.423\times0.05$. (ii) State the number of decimal places.
+\item (i) Calculate $\dfrac{820}{3}\div\dfrac{4}{27}$. (ii) State the number of significant figures.
+\end{enumerate}
+\solution{\begin{enumerate}[label=(\alph*)]\item (i) $\boxed{26.073}$; (ii) $\boxed{26.1}$.\item (i) $0.423\times0.05=\boxed{0.02115}$; (ii) $\boxed{5}$ decimal places.\item $\frac{820}{3}\times\frac{27}{4}=820\times\frac94=\boxed{1845}$; (ii) $\boxed{4}$ significant figures.\end{enumerate}}
+\section*{Question 5 \hfill [5]}
+A student made two mistakes while estimating, after rounding every value to 1 significant figure:
+\[\frac{(22.83-9.83)^2+(0.834-0.297)\times6.1+(9.4+8.5)}{5.2-(-5.94)}.\]
+\begin{enumerate}[label=(\alph*)]\item Identify the two lines containing mistakes.\item Correctly estimate the answer, showing all steps.\end{enumerate}
+\solution{Rounded values: $23,10,0.8,0.3,6,9,9,5,-6$.\\ The errors are in Line 4 (incorrectly changes $0.5\times6+18$ to $0.5\times(6+18)$) and Line 5 (drops the $+18$ term).\\ Correct estimate:\[\frac{(23-10)^2+(0.8-0.3)\times6+(9+9)}{5-(-6)}=\frac{169+3+18}{11}=\frac{190}{11}=\boxed{17\frac3{11}\approx17.27}.\]}
+\end{document}

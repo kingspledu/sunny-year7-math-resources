@@ -1,0 +1,172 @@
+[
+  {
+    "title": "학습 범위 안내",
+    "kind": "복습 안내",
+    "original": "Y7 26_27 A1 Revision List.pdf",
+    "url": "resources/01.pdf",
+    "pages": 2,
+    "bytes": 66631,
+    "sha256": "bdb9018bd83efa55a26c3a6832eaff07f3da81f4be520cc8feb4e5d8a94bddb2",
+    "warning": false
+  },
+  {
+    "title": "Unit 1 · 수의 종류",
+    "kind": "문제지",
+    "original": "Year_7_Check_Up_Unit_1___Types_of_Number.pdf",
+    "url": "resources/02.pdf",
+    "pages": 9,
+    "bytes": 889056,
+    "sha256": "15b8d1217a5d409ab58948632d4aa57441ad42d5e9c4e1a0298bc05b4db97ea3",
+    "warning": false
+  },
+  {
+    "title": "Unit 1 · MS",
+    "kind": "정답 자료",
+    "original": "MS Year 7 Check Up Unit 1 - Types of Numbers.pdf",
+    "url": "resources/03.pdf",
+    "pages": 7,
+    "bytes": 1038433,
+    "sha256": "5c2aecfb2493e713e3bdffa616776fb255cf6b767494b1d57a8f73c13f352bc7",
+    "warning": false
+  },
+  {
+    "title": "Unit 2 · 분수와 소수",
+    "kind": "문제지",
+    "original": "Year_7_Check_Up_Unit_2___Fractions_and_Decimals.pdf",
+    "url": "resources/04.pdf",
+    "pages": 11,
+    "bytes": 920495,
+    "sha256": "4526bba9769e62d71d7904d5694abb4f6035e898ff1256c8b7044cf7346316c9",
+    "warning": false
+  },
+  {
+    "title": "Unit 2 · MS",
+    "kind": "정답 자료",
+    "original": "Year 7 Check Up Unit 2 - Fractions and Decimals MS.pdf",
+    "url": "resources/05.pdf",
+    "pages": 9,
+    "bytes": 257445,
+    "sha256": "5627817bdeed45320f0661d7a8451a8897a4eead0716b9124ab3a184120950fb",
+    "warning": false
+  },
+  {
+    "title": "Unit 3 · 약수와 배수",
+    "kind": "문제지",
+    "original": "Year_7_Check_Up_Unit_3___Factors_and_Multiples.pdf",
+    "url": "resources/06.pdf",
+    "pages": 10,
+    "bytes": 882569,
+    "sha256": "e57dd63a6fe42bd657af25b8bb3072ecb59ece49997d58a7aa14a4c5f1b5e091",
+    "warning": false
+  },
+  {
+    "title": "Unit 3 · MS",
+    "kind": "정답 자료",
+    "original": "Year 7 Check Up Unit 3 - Factors and Multiples MS.pdf",
+    "url": "resources/07.pdf",
+    "pages": 8,
+    "bytes": 1720474,
+    "sha256": "4c98cc443427e9638dec6a51c89bebc8f0d64d7a56dbf6e6eeb1299b23b5ad76",
+    "warning": false
+  },
+  {
+    "title": "Assessment 1 · 원본 시험지",
+    "kind": "시험지",
+    "original": "2025_26 Year 7 Assessment 1 (1).pdf",
+    "url": "resources/08.pdf",
+    "pages": 11,
+    "bytes": 740849,
+    "sha256": "c0182048aa758a6edad27f808cb114a11b226e9fa5aaab4f1907e4890772ea10",
+    "warning": false
+  },
+  {
+    "title": "Assessment 1 · MS",
+    "kind": "정답 자료",
+    "original": "MS 2025_26 Year 7 Assessment 1 (1).pdf",
+    "url": "resources/09.pdf",
+    "pages": 12,
+    "bytes": 395239,
+    "sha256": "df18b203a1fa653d2de2f855c9513cd36b406325b919ed154f7eaf9cc3d8e00e",
+    "warning": false
+  },
+  {
+    "title": "All Mathematics Materials Combined",
+    "kind": "가공 자료",
+    "original": "Year_7_All_Mathematics_Materials_Combined.pdf",
+    "url": "resources/11.pdf",
+    "pages": 79,
+    "bytes": 5116206,
+    "sha256": "5e3d639b105260a1f57eee7cec12f71dd40f2ec909d3e787f91cbae10d42cd51",
+    "warning": false
+  },
+  {
+    "title": "Assessment 1 Section A",
+    "kind": "가공 자료",
+    "original": "Year_7_Assessment_1_Section_A.pdf",
+    "url": "resources/12.pdf",
+    "pages": 5,
+    "bytes": 599843,
+    "sha256": "45764eebb6e7ae638f68455ebe0bd3549b20f10ef2c1e3ffd90acfad183ad3a9",
+    "warning": false
+  },
+  {
+    "title": "Assessment 1 Section A filled solutions",
+    "kind": "수정 필요",
+    "original": "Year_7_Assessment_1_Section_A_filled_solutions.pdf",
+    "url": "resources/13.pdf",
+    "pages": 5,
+    "bytes": 603056,
+    "sha256": "179b03470641a5d652c24fd98709cbce6cee931f2119749f8bf49564ae9dc186",
+    "warning": true
+  },
+  {
+    "title": "Assessment 1 Section A textbook solutions",
+    "kind": "수정 필요",
+    "original": "Year_7_Assessment_1_Section_A_textbook_solutions.pdf",
+    "url": "resources/14.pdf",
+    "pages": 2,
+    "bytes": 3561,
+    "sha256": "12273d8b07b87993a0ba4034704ecb388178f4d4f296263f090e938dca553565",
+    "warning": true
+  },
+  {
+    "title": "Assessment 1 Section A with Solutions",
+    "kind": "수정 필요",
+    "original": "Year_7_Assessment_1_Section_A_with_Solutions.pdf",
+    "url": "resources/15.pdf",
+    "pages": 7,
+    "bytes": 602396,
+    "sha256": "56ec5ed5a9b06b2407dfde577a870e9d3add155c75893d18c3dc2eef67bcfb7e",
+    "warning": true
+  },
+  {
+    "title": "Assessment 1 Section B",
+    "kind": "가공 자료",
+    "original": "Year_7_Assessment_1_Section_B.pdf",
+    "url": "resources/16.pdf",
+    "pages": 3,
+    "bytes": 157049,
+    "sha256": "cc1ade969ebc73cefc7f56619507fd7887ab1a7615fd1b8971c0f8d3ba4e7eba",
+    "warning": false
+  },
+  {
+    "title": "Assessment 1 Section C",
+    "kind": "가공 자료",
+    "original": "Year_7_Assessment_1_Section_C.pdf",
+    "url": "resources/17.pdf",
+    "pages": 3,
+    "bytes": 154966,
+    "sha256": "9c8d52af458d81288a711828a17f9bf31a50f21a9671772ccb338a0538b44fbe",
+    "warning": false
+  },
+  {
+    "title": "Section A Level Practice Materials",
+    "kind": "가공 자료",
+    "original": "Year_7_Section_A_Level_Practice_Materials.pdf",
+    "url": "resources/18.pdf",
+    "pages": 37,
+    "bytes": 1730374,
+    "sha256": "0cb053d8ec12a129e147e76e978563abe163e699bdd6498fa5f08397bc18424d",
+    "warning": false
+  }
+]
